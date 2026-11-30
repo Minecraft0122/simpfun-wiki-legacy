@@ -536,8 +536,8 @@
       "kind": "document",
       "source": "docs-web/03-create.mdx",
       "destination": "content/docs/web/03-create.mdx",
-      "bytes": 1756,
-      "sha256": "9d1c4cbe266a7795b0f46e63d2de311ae3e6f11896f41644746907e864078bd9"
+      "bytes": 1842,
+      "sha256": "7001fea342e84f22acd7c7c4cc3fc1bd955b4450d514c3632e3f21ced691763b"
     },
     {
       "kind": "document",
@@ -550,8 +550,8 @@
       "kind": "document",
       "source": "docs-web/05-mechanism.mdx",
       "destination": "content/docs/web/05-mechanism.mdx",
-      "bytes": 1954,
-      "sha256": "1897516b59336289dba90706c71022a6fa22221cb8cbf96fd17116d441915d60"
+      "bytes": 2019,
+      "sha256": "ba417144a567bf78b7d7d96997a0bcc0c89a2cb5cea4583b8f6ac2555bd07cc5"
     },
     {
       "kind": "document",
