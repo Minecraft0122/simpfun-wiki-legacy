@@ -28,6 +28,12 @@ When adding an MDX component, register it in `getMDXComponents` so both normal r
 - Use existing `lucide-react` icons.
 - Keep visual presentation in components; do not restyle documentation content to compensate for a migration issue.
 
+## Site-wide Notices vs Root-Layout Banners
+
+- Never render a banner/notice above `{children}` in `src/app/layout.tsx`: Fumadocs' docs grid is sized `100dvh` and offsets its sticky rows by `--fd-banner-height` (default `0px`), so a normal-flow root banner pushes the sidebar footer (GitHub link + theme switch) below the fold on desktop.
+- A sticky banner replicating Fumadocs' `Banner` contract (runtime height measurement publishing `--fd-banner-height`) was also tried and rejected: it adds client JS and failed mobile compatibility (task `12-01-fix-sidebar-footer-pinned`).
+- Site-wide notices belong in page content, following Simpfun-Wiki's `LicenseNotice` pattern: `LegacyNotice` renders as the first child of `DocsPage` and at the top of the docs index page. It scrolls with content, touches no layout geometry, and stays a Server Component.
+
 ## Generated Images
 
 OG image routes must use the bundled font assets under `src/assets/fonts` instead of runtime Google Font fallback downloads. The Noto Sans SC subset covers the current page titles and descriptions, so update the subset when introducing characters outside that set.
@@ -45,3 +51,4 @@ OG image routes must use the bundled font assets under `src/assets/fonts` instea
 - Importing browser-only APIs into a Server Component.
 - Creating a parallel MDX component registry.
 - Hardcoding site domain or repository values instead of using `src/lib/shared.ts`.
+- Placing a site-wide notice in the root layout, where Fumadocs' docs grid reads it as a missing `--fd-banner-height`.
