@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import { ArrowRight, Bot } from 'lucide-react';
 import { source } from '@/lib/source';
 import { collectDocsSections } from '@/lib/docs-sections';
+import { LegacyNotice } from '@/components/legacy-notice';
 
 export const metadata: Metadata = {
   title: '选择文档',
@@ -15,7 +16,8 @@ export default function DocsIndexPage() {
 
   return (
     <div className="mx-auto w-full max-w-5xl px-4 py-12">
-      <h1 className="text-2xl font-bold tracking-tight md:text-3xl">选择文档</h1>
+      <LegacyNotice />
+      <h1 className="mt-4 text-2xl font-bold tracking-tight md:text-3xl">选择文档</h1>
       <p className="mt-3 text-fd-muted-foreground">请选择你需要查阅的内容</p>
       <div className="mt-8 grid gap-4 md:grid-cols-3">
         {entries.map((entry) => {

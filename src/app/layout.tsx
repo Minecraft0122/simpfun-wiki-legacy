@@ -3,7 +3,6 @@ import { Provider } from '@/components/provider';
 import { appName, siteUrl } from '@/lib/shared';
 import { source } from '@/lib/source';
 import { collectDocsSections } from '@/lib/docs-sections';
-import { LegacyNotice } from '@/components/legacy-notice';
 import './global.css';
 // Shared css chunk for all routes: ImageZoom (used by docs pages) imports the
 // same file, so route-prefetch css hints always match a stylesheet that is
@@ -26,10 +25,7 @@ export default function Layout({ children }: LayoutProps<'/'>) {
   return (
     <html lang="zh-CN" suppressHydrationWarning>
       <body className="flex min-h-screen flex-col overflow-x-hidden">
-        <Provider sections={collectDocsSections(source.getPageTree())}>
-          <LegacyNotice />
-          {children}
-        </Provider>
+        <Provider sections={collectDocsSections(source.getPageTree())}>{children}</Provider>
       </body>
     </html>
   );
