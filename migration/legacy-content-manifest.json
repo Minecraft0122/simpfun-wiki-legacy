@@ -81,8 +81,8 @@
       "kind": "document",
       "source": "docs-mcbe/04-bds-input-worlds.mdx",
       "destination": "content/docs/mcbe/04-bds-input-worlds.mdx",
-      "bytes": 3411,
-      "sha256": "d05b8990406c9934c213357414409da737c00117134a5b1dfce0762c12b228e4"
+      "bytes": 3414,
+      "sha256": "2ef8346441fa1b85179007534523db02f583de880da912dd76cc1d696f1e7ba8"
     },
     {
       "kind": "document",
@@ -95,8 +95,8 @@
       "kind": "document",
       "source": "docs-mcbe/06-bds-add-plugin.mdx",
       "destination": "content/docs/mcbe/06-bds-add-plugin.mdx",
-      "bytes": 1356,
-      "sha256": "a1601eb705545a85f458b9bd7df3be130630fc4dcaf3c03ca430793eeb16dd50"
+      "bytes": 1338,
+      "sha256": "34394d984e6993c476356857c3f8f92e9333c5d297455aed84e1a3981c7ef5b2"
     },
     {
       "kind": "document",
@@ -361,8 +361,8 @@
       "kind": "document",
       "source": "docs-mcje/40-extensions/03-adddatapack.mdx",
       "destination": "content/docs/mcje/40-extensions/03-adddatapack.mdx",
-      "bytes": 508,
-      "sha256": "736bb1d976f44d1f2ba681029f1078880c6b4fc24ad1caa4c7118d31d9d24461"
+      "bytes": 524,
+      "sha256": "1bb5ded47bba20ed70f6b3b4ec301ba93dafd9588612f887f02227a8f69afe00"
     },
     {
       "kind": "document",
@@ -403,29 +403,29 @@
       "kind": "document",
       "source": "docs-mcje/50-server_install/03-fabric.mdx",
       "destination": "content/docs/mcje/50-server_install/03-fabric.mdx",
-      "bytes": 6261,
-      "sha256": "459b9481d65ae709844336513d7ba3bdf8b3bc9964cc46e69f3353750be720d4"
+      "bytes": 6262,
+      "sha256": "8f6936c0ae0bcaa8e044e78ba0ce225ff2ad5bd0096c7ee5d70bf4145d335158"
     },
     {
       "kind": "document",
       "source": "docs-mcje/50-server_install/04-neoforge.mdx",
       "destination": "content/docs/mcje/50-server_install/04-neoforge.mdx",
-      "bytes": 3879,
-      "sha256": "dd55e8479fff8e7c8adbc71863f3924ad7064d84bbe0c87bb59e74191126b057"
+      "bytes": 4052,
+      "sha256": "5eb82a16a3676d5b1d4305084557420babe92c1bbed740d030f57909b05dafcd"
     },
     {
       "kind": "document",
       "source": "docs-mcje/50-server_install/05-mix.mdx",
       "destination": "content/docs/mcje/50-server_install/05-mix.mdx",
-      "bytes": 3653,
-      "sha256": "f00031fa5bee23a164e4659f81e2b3c00f67f121f09d1b67a58770d64e2f9f98"
+      "bytes": 3654,
+      "sha256": "ab4b45112e4f2f903befbe87610e3cf58eca5595210288f298df8b90cb114f69"
     },
     {
       "kind": "document",
       "source": "docs-mcje/50-server_install/06-serverpackcreator.mdx",
       "destination": "content/docs/mcje/50-server_install/06-serverpackcreator.mdx",
-      "bytes": 2192,
-      "sha256": "99d8836ef65281ccd3a21b27b430163cd814a3f39566a3351be0f08510adc8e8"
+      "bytes": 2191,
+      "sha256": "84fb78ed9d71e2d7f8501b448bf93b1cce2dfb301f4b660e00db0e2825b41d13"
     },
     {
       "kind": "document",
